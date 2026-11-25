@@ -1,0 +1,34 @@
+{
+  "name": "sammi-fixer-upper-helper",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx ./src/main.ts",
+    "transpile": "tsc --project tsconfig.app.json",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Landiie/SAMMI-Fixer-Upper-Helper.git"
+  },
+  "author": "Landie",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Landiie/SAMMI-Fixer-Upper-Helper/issues"
+  },
+  "homepage": "https://github.com/Landiie/SAMMI-Fixer-Upper-Helper#readme",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^26.6.7",
+    "@types/ws": "^8.18.2",
+    "eslint": "^10.15.0",
+    "eslint-plugin-unicorn": "^80.0.0",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0"
+  },
+  "dependencies": {
+    "ws": "^8.23.0"
+  }
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fixer Upper Auth</title>
+</head>
+<body>
+
+    <h1 id="statusText">Something went wrong, try to reauthenticate!</h1>
+
+    <script>
+        parseLocation()
+
+        async function parseLocation() {
+            const locationHash = decodeURIComponent(location.hash)
+            if (!locationHash.startsWith('#access_token=')) return
+            const statusTextElm = document.getElementById('statusText')
+            statusTextElm.textContent = 'Sending to Fixer Upper Helper...'
+            const locationHashAsQuery = locationHash.replace('#access_token=', '?access_token=')
+            const res = await fetch(`http://localhost:56252/auth${locationHashAsQuery}`)
+            if (!res.ok) {
+                statusTextElm.textContent = 'There was an issue sending back to Fixer Upper Helper: ' + res.statusText
+                return
+            }
+            statusTextElm.textContent = 'All good, you can return to SAMMI now :3'
+        }
+        
+    </script>
+</body>
+</html>

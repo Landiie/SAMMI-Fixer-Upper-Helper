@@ -1,0 +1,18 @@
+{
+	"compilerOptions": {
+		"allowJs": true,
+		"chect": true,
+        "exackJs": true,
+		"noEmitOptionalPropertyTypes": false,
+		"rootDir": ".",
+		"module": "nodenext",
+		"target": "esnext",
+		"types": ["node"],
+		"isolatedModules": true,
+		"moduleDetection": "force",
+		"skipLibCheck": true,
+        "composite": true
+	},
+	"exclude": ["src/**"],
+	"include": ["**/*.ts", "**/*.js", "**/*.mjs"]
+}
