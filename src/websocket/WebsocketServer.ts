@@ -6,9 +6,9 @@ class WebsocketServer {
 	#clients: WebSocket[] = []
 	#server: WebSocketServer | null = null
 	constructor() {
-		const wss = new WebSocketServer({ port: PORT })
+		// const wss = new WebSocketServer({ port: PORT })
 
-		wss.on("connection", (ws) => {})
+		// wss.on("connection", (ws) => {})
 	}
 }
 

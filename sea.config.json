@@ -1,0 +1,9 @@
+{
+	"main": "dist_bundled/bundle.js",
+	"mainFormat": "module",
+	"output": "dist_bin/bin.exe",
+	"disableExperimentalSEAWarning": true, 
+	"useSnapshot": false,
+	"useCodeCache": true, 
+	"execArgvExtension": "none"
+}

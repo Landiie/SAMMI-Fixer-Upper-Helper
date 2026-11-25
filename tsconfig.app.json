@@ -3,7 +3,7 @@
 	"compilerOptions": {
 		"rootDir": "./src",
 		"outDir": "./dist",
-		"module": "nodenext",
+		"module": "esnext",
 		"target": "esnext",
 		"types": ["node"],
 		// "sourceMap": true,
@@ -20,10 +20,11 @@
 		"isolatedModules": true,
 		"noUncheckedSideEffectImports": true,
 		"moduleDetection": "force",
+		"moduleResolution": "bundler",
 		"skipLibCheck": true,
 		"allowJs": true,
-		"checkJs": false
+		"checkJs": false,
 	},
-    
-	"include": ["src/**/*.ts", "src/**/*.js"],
+	
+	"include": ["src/**/*.ts", "src/**/*.js"]
 }

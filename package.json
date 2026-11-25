@@ -4,7 +4,11 @@
   "main": "index.js",
   "scripts": {
     "dev": "tsx ./src/main.ts",
-    "transpile": "tsc --project tsconfig.app.json",
+    "build": "npm run bundle && npm run binary",
+    "bundle": "node esbuild.config.mjs",
+    "binary": "pkg --targets node16-windows-x64 --output dist_bin/bin.exe dist/bundle.js",
+    "binary:sea_comment": "echo deprecated, binary file size way too big, use pkg",
+    "binary:sea": "node --build-sea sea.config.json",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -16,13 +20,16 @@
   "bugs": {
     "url": "https://github.com/Landiie/SAMMI-Fixer-Upper-Helper/issues"
   },
+  "type": "module",
   "homepage": "https://github.com/Landiie/SAMMI-Fixer-Upper-Helper#readme",
   "description": "",
   "devDependencies": {
-    "@types/node": "^26.6.7",
+    "@types/node": "^26.6.10",
     "@types/ws": "^8.18.2",
+    "esbuild": "^0.28.2",
     "eslint": "^10.15.0",
     "eslint-plugin-unicorn": "^80.0.0",
+    "pkg": "^5.8.1",
     "prettier": "^3.10.1",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
