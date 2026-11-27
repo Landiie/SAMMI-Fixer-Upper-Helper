@@ -24,6 +24,7 @@
 		"skipLibCheck": true,
 		"allowJs": true,
 		"checkJs": false,
+		"composite": true
 	},
 	
 	"include": ["src/**/*.ts", "src/**/*.js"]
