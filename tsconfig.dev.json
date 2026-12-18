@@ -15,5 +15,5 @@
         "composite": true
 	},
 	"exclude": ["src/**", "dist", "dist_bin", "node_modules"],
-	"include": ["**/*.ts", "**/*.js", "**/*.mjs", "esbuild.config.mts"]
+	"include": ["**/*.ts", "**/*.js", "**/*.mjs", "esbuild.config.ts"]
 }

@@ -8,7 +8,7 @@ import authHtmlString from './auth.html'
 
 const PORT = 56252
 
-export class AuthServer {
+export class TwitchAuthServer {
 	#httpServer: http.Server | null = null
 
 	constructor() {

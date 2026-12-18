@@ -28,7 +28,9 @@ export default defineConfig(
 			"unicorn/consistent-conditional-object-spread": "off",
 			"unicorn/prefer-ternary": "off", //sometimes i like to make more readable code
 			"unicorn/name-replacements": "off", //sometimes i like to make more readable code
-			"unicorn/numeric-separators-style": "off" //???
+			"unicorn/numeric-separators-style": "off", //???
+			"unicorn/no-process-exit": "off", //this is a CLI application.
+			"unicorn/prefer-smaller-scope": "off" //sometimes minimizing scope can increase complexity for no good reason, especially when its something like types that dont have any performance impact.
 		},
 	},
 )

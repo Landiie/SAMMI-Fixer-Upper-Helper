@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "node esbuild.config.mts --watch",
     "build": "npm run bundle && npm run binary",
-    "bundle": "node esbuild.config.ts",
+    "bundle": "node esbuild.config.mts",
     "binary": "pkg --targets node16-windows-x64 --output dist_bin/bin.exe dist/bundle.cjs",
     "binary:sea_comment": "echo deprecated, binary file size way too big, use pkg",
     "binary:sea": "node --build-sea sea.config.json",
@@ -37,6 +37,9 @@
     "typescript-eslint": "^8.74.0"
   },
   "dependencies": {
+    "@twurple/api": "^8.2.0",
+    "@twurple/auth": "^8.2.0",
+    "@twurple/eventsub-ws": "^8.2.0",
     "ws": "^8.23.0"
   }
 }
